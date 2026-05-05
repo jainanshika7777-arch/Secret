@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Something Special 💛</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial;
+  text-align:center;
+  background: linear-gradient(to bottom, #ffd6e8, #e0c3fc);
+}
+
+.page { display:none; padding:50px; }
+.active { display:block; }
+
+h1, h2, p {
+  color:#444;
+}
+
+button {
+  padding:12px 25px;
+  margin:10px;
+  border:none;
+  border-radius:25px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.yes { background:#ff9eb5; }
+.no { background:#ddd; }
+
+button:hover {
+  transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Page 1 -->
+<div class="page active" id="page1">
+<h1>🧸🦋 Something special for someone special 💛🦋🧸</h1>
+<p>Do you want to see?</p>
+<button class="yes" onclick="show('page3')">Yes 💖</button>
+<button class="no" onclick="show('page2')">No 😒</button>
+</div>
+
+<!-- No Page -->
+<div class="page" id="page2">
+<h2>Really you don't want to see this? 🥺🥺🥺<br>
+I thought you love me 👉🏻👈🏻🥺</h2>
+<button onclick="show('page1')">Go Back</button>
+</div>
+
+<!-- Yes Page -->
+<div class="page" id="page3">
+<h2>I knew it you want to see 😏💖</h2>
+<p>
+Ohhh my lovely boy your girl really loves you so much 💕<br>
+She made this for youhh... I hope you like it 🥹<br><br>
+Ready for next page?
+</p>
+<button class="yes" onclick="show('page4')">Yes
